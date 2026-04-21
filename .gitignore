@@ -1,0 +1,14 @@
+# Vivado files to ignore
+*.jou
+*.log
+*.str
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.Xil/
+
+# OS files
+.DS_Store
+Thumbs.db
